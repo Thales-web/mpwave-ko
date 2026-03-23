@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mpWAV | ClearSense Audio - 프리미엄 스마트 리스닝 앱</title>
+    <meta name="description"
+        content="ClearSense Audio는 주변 소음으로 인해 대화가 어려울 때 목소리를 선명하게 들을 수 있도록 도와주는 스마트 리스닝 앱입니다. 특별한 기기 없이 스마트폰과 이어폰만 있으면 됩니다.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">mpWAV <span>| ClearSense Audio</span></div>
+            <a href="#cta" class="btn-primary nav-btn">무료 다운로드</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="video-container">
+            <!-- Background poster / video. Using image for now. Background logic is mostly CSS. -->
+            <video autoplay loop muted playsinline class="hero-video" poster="assets/hero_bg_2.webp"
+                style="background-image: url('assets/hero_bg_2.webp'); background-size: cover; background-position: center 20%;">
+                <!-- Provide video source if available -->
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content animate-on-scroll">
+            <div class="badge">🏆 CES 혁신상 & USA TODAY 수상</div>
+            <h1 class="bold-headline">모든 대화, 선명하게.</h1>
+            <p class="hero-subheadline">스마트폰과 이어폰만으로<br>목소리를 선명하게 들려주는 앱.</p>
+            <div class="hero-buttons">
+                <a href="#cta" class="btn-primary large-btn">무료로 시작하기</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Gallery / Showcase Section -->
+    <section class="showcase" id="showcase">
+        <div class="container animate-on-scroll">
+            <div class="section-header text-center">
+                <h2>세대 간의 연결</h2>
+                <p>가족, 동료, 사랑하는 사람들과 어떤 환경에서도 깊이 연결될 수 있도록 설계되었습니다.
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item animate-on-scroll delay-1">
+                    <img src="assets/grandmom.png" alt="할아버지와 손주가 대화하는 모습">
+                    <div class="gallery-overlay">
+                        <h3>따뜻한 순간들</h3>
+                        <p>손주들의 이야기를 아주 작은 부분까지 빠짐없이 들어보세요.</p>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll delay-2">
+                    <img src="assets/grandfather.png" alt="시끄러운 식당에 있는 어르신">
+                    <div class="gallery-overlay">
+                        <h3>어떤 인파 속에서도 선명하게</h3>
+                        <p>수많은 사람들이 있는 식당에서도 크리스탈처럼 맑은 목소리를 경험해보세요.</p>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll delay-3">
+                    <img src="assets/friend_3.webp" alt="친구들과 즐거운 대화">
+                    <div class="gallery-overlay">
+                        <h3>더 오래, 더 활발하게</h3>
+                        <p>회의와 업무 현장에서도 선명하게 들으며 경제 활동을 이어가세요.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats / Highlights Section -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card animate-on-scroll">
+                    <i class="fa-solid fa-award"></i>
+                    <h3>다수의 수상 경력</h3>
+                    <p>디지털 헬스 혁신을 인정받아 CES와 USA TODAY에서 수상했습니다.</p>
+                </div>
+                <div class="stat-card animate-on-scroll delay-1">
+                    <i class="fa-solid fa-microphone-lines"></i>
+                    <h3>25년 이상의 경력</h3>
+                    <p>25년 이상 쌓아온 음성 기술 연구를 바탕으로 제작되었습니다.</p>
+                </div>
+                <div class="stat-card animate-on-scroll delay-2">
+                    <i class="fa-brands fa-bluetooth-b"></i>
+                    <h3>100% 호환성</h3>
+                    <p>유선 및 무선 블루투스 이어폰과 완벽하게 호환됩니다.</p>
+                </div>
+                <div class="stat-card animate-on-scroll delay-3">
+                    <i class="fa-solid fa-bolt"></i>
+                    <h3>실시간 처리</h3>
+                    <p>복잡한 설정 없이, 시작 버튼을 누르는 순간 즉시 선명해집니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="quote-section" id="quote">
+        <div class="container animate-on-scroll">
+            <div class="quote-content">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <blockquote>
+                    "매번 가족 모임이 부담스러웠어요. 주변 소음이 너무 심했거든요. 하지만 클리어센스 오디오 덕분에
+                    이제 손주들의 눈을 맞추고 모든 이야기를 다 들을 수 있게 되었습니다. 저에게 다시 자신감을 찾아주었죠."
+                </blockquote>
+                <div class="quote-author">
+                    <div class="author-avatar">M</div>
+                    <div class="author-info">
+                        <strong>마가렛(Margaret), 72세</strong>
+                        <span>실제 사용자, 미국 오하이오</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta" id="cta">
+        <div class="container animate-on-scroll">
+            <div class="cta-box">
+                <h2>사랑하는 사람들의 목소리를 들을 준비가 되셨나요?</h2>
+                <p>지금 바로 클리어센스 오디오를 다운로드하세요. 다음 가족 모임이나 커피 타임, 혹은 미팅에서 직접 경험해보세요.</p>
+                <div class="cta-buttons">
+                    <a href="https://apps.apple.com/kr/app/clearsenseaudio/id6505052324?l=en-GB" target="_blank"
+                        rel="noopener noreferrer" class="btn-store">
+                        <i class="fa-brands fa-apple"></i>
+                        <div class="btn-text">
+                            <span class="small">다운로드하기</span>
+                            <span class="large">App Store</span>
+                        </div>
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.mpwav.clearsenseaudio&pli=1"
+                        target="_blank" rel="noopener noreferrer" class="btn-store">
+                        <i class="fa-brands fa-google-play"></i>
+                        <div class="btn-text">
+                            <span class="small">다운로드하기</span>
+                            <span class="large">Google Play</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">mpWAV <span>| ClearSense</span></div>
+                    <p>시끄러운 곳에서도 목소리를 잘 들을 수 있는 스마트 리스닝 앱. 특별한 기기 없이, 스마트폰과 일반 이어폰만 있으면 됩니다.</p>
+                </div>
+            </div>
+            <div class="footer-legal">
+                <div class="legal-notice">
+                    <strong>중요 안내:</strong> 클리어센스 오디오는 의료기기가 아닙니다. 일상적인 청취를 돕는 앱이며 보청기를 대체할 수 없습니다.
+                </div>
+                <div class="legal-links">
+                    <span>&copy; 2026 mpWAV. All rights reserved.</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
